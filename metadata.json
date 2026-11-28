@@ -1,0 +1,6 @@
+{
+  "name": "CBT UAS Ilmu Pendidikan Islam — FTK UIN Sunan Ampel Surabaya",
+  "description": "Sistem Computer Based Test (CBT) Ujian Akhir Semester mata kuliah Ilmu Pendidikan Islam Prodi S1 PGMI Fakultas Tarbiyah dan Keguruan UIN Sunan Ampel Surabaya dengan pengacakan soal sistematis, proteksi anti-kecurangan, dan penilaian esai otomatis berbasis rubrik.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
